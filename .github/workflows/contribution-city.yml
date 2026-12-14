@@ -1,0 +1,36 @@
+name: Contribution City
+
+on:
+  schedule:
+    - cron: '17 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render night version
+        uses: subin-shk/github-contribution-visualizer@v1
+        with:
+          username: ${{ github.repository_owner }}
+          options: 'style=city&theme=night'
+          output: contribution-night.svg
+
+      - name: Render day version
+        uses: subin-shk/github-contribution-visualizer@v1
+        with:
+          username: ${{ github.repository_owner }}
+          options: 'style=city&theme=day'
+          output: contribution-day.svg
+
+      - name: Commit images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add contribution-day.svg contribution-night.svg
+          git diff --staged --quiet || (git commit -m "Update contribution city" && git push)
