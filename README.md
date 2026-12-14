@@ -26,67 +26,99 @@ I like exploring things, building them and solving problems. I learn best by exp
 - **System design:** LLD and HLD, scalability, reliability and observability
 - **Shipping:** containerized services, CI/CD, load testing and monitoring
 
+
 ## Tech Stack
 
-**Engineering**<br>
-![LLD](https://img.shields.io/badge/LLD-24292f?style=flat-square)
-![HLD](https://img.shields.io/badge/HLD-24292f?style=flat-square)
-![Microservices](https://img.shields.io/badge/Microservices-24292f?style=flat-square)
-![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-24292f?style=flat-square)
-![REST APIs](https://img.shields.io/badge/REST_APIs-24292f?style=flat-square)
-![Event-driven](https://img.shields.io/badge/Event--driven-24292f?style=flat-square)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-24292f?style=flat-square)
+**Engineering Focus**
 
-**Languages**<br>
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+`LLD` · `HLD` · `Microservices` · `Distributed Systems` · `REST APIs` · `Event-driven Systems` · `Agentic AI`
 
-**Backend and Frameworks**<br>
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+### Languages
 
-**AI and ML**<br>
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/java" width="34" height="34" alt="Java"/><br/><sub>Java</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/python" width="34" height="34" alt="Python"/><br/><sub>Python</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/cplusplus" width="34" height="34" alt="C++"/><br/><sub>C++</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/c" width="34" height="34" alt="C"/><br/><sub>C</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/go" width="34" height="34" alt="Go"/><br/><sub>Go</sub></td>
+  </tr>
+</table>
+SQL
 
-**Data and Messaging**<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+### Backend & Frameworks
 
-**Cloud and DevOps**<br>
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/springboot" width="34" height="34" alt="Spring Boot"/><br/><sub>Spring Boot</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/fastapi" width="34" height="34" alt="FastAPI"/><br/><sub>FastAPI</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/flask" width="34" height="34" alt="Flask"/><br/><sub>Flask</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/nodedotjs" width="34" height="34" alt="Node.js"/><br/><sub>Node.js</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/express" width="34" height="34" alt="Express"/><br/><sub>Express</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/react" width="34" height="34" alt="React"/><br/><sub>React</sub></td>
+  </tr>
+</table>
 
-**Observability and Testing**<br>
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqubeserver&logoColor=white)
+### AI & Machine Learning
 
-**Editors and OS**<br>
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
-![Zed](https://img.shields.io/badge/Zed-084CCF?style=flat-square&logo=zedindustries&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white)
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/langchain" width="34" height="34" alt="LangChain"/><br/><sub>LangChain</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/tensorflow" width="34" height="34" alt="TensorFlow"/><br/><sub>TensorFlow</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/pytorch" width="34" height="34" alt="PyTorch"/><br/><sub>PyTorch</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/numpy" width="34" height="34" alt="NumPy"/><br/><sub>NumPy</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/pandas" width="34" height="34" alt="Pandas"/><br/><sub>Pandas</sub></td>
+  </tr>
+</table>
 
----
+### Data & Messaging
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/postgresql" width="34" height="34" alt="PostgreSQL"/><br/><sub>PostgreSQL</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/mongodb" width="34" height="34" alt="MongoDB"/><br/><sub>MongoDB</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/redis" width="34" height="34" alt="Redis"/><br/><sub>Redis</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/apachekafka" width="34" height="34" alt="Kafka"/><br/><sub>Apache Kafka</sub></td>
+  </tr>
+</table>
+
+### Cloud & DevOps
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/amazonaws" width="34" height="34" alt="AWS"/><br/><sub>AWS</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/docker" width="34" height="34" alt="Docker"/><br/><sub>Docker</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/kubernetes" width="34" height="34" alt="Kubernetes"/><br/><sub>Kubernetes</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/githubactions" width="34" height="34" alt="GitHub Actions"/><br/><sub>GitHub Actions</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/git" width="34" height="34" alt="Git"/><br/><sub>Git</sub></td>
+  </tr>
+</table>
+
+### Observability & Testing
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/prometheus" width="34" height="34" alt="Prometheus"/><br/><sub>Prometheus</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/grafana" width="34" height="34" alt="Grafana"/><br/><sub>Grafana</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/k6" width="34" height="34" alt="k6"/><br/><sub>k6</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/sonarqube" width="34" height="34" alt="SonarQube"/><br/><sub>SonarQube</sub></td>
+  </tr>
+</table>
+
+### Development Environment
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/visualstudiocode" width="34" height="34" alt="VS Code"/><br/><sub>VS Code</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/intellijidea" width="34" height="34" alt="IntelliJ IDEA"/><br/><sub>IntelliJ IDEA</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/zedindustries" width="34" height="34" alt="Zed"/><br/><sub>Zed</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/linux" width="34" height="34" alt="Linux"/><br/><sub>Linux</sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/fedora" width="34" height="34" alt="Fedora"/><br/><sub>Fedora</sub></td>
+  </tr>
+</table>
+
 
 ## Open Source and Collaboration
 
