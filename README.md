@@ -1,14 +1,12 @@
+<p align="center">
+  <img src="./banner.webp" width="100%" alt="Developer technology banner" />
+</p>
+
 <h1 align="center">Sujay Sudharshan</h1>
 
 <p align="center">
   Backend & AI Engineer · Agentic AI · Distributed Systems
 </p>
-
-<p align="center">
-  <img src="./banner.svg" width="100%" alt="Personal developer banner" />
-</p>
-
----
 
 ## About
 
