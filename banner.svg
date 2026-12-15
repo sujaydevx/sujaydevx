@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Sujay Sudharshan — Backend and AI Engineer">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060A12"/>
+      <stop offset="0.5" stop-color="#0A1120"/>
+      <stop offset="1" stop-color="#070C16"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E293B"/>
+      <stop offset="0.5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E2E8F0"/>
+      <stop offset="0.45" stop-color="#7DD3FC"/>
+      <stop offset="0.55" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#E2E8F0"/>
+      <animate attributeName="x1" values="-0.6;1.6" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0.4;2.6" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.35"/>
+    </pattern>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="10" y="10" width="1180" height="320" rx="20" fill="url(#card)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="10" y="10" width="1180" height="320" rx="20" fill="url(#grid)" opacity="0.5"/>
+  <ellipse cx="980" cy="170" rx="250" ry="160" fill="url(#halo)"/>
+
+  <rect x="34" y="84" width="3" height="172" rx="1.5" fill="#38BDF8" opacity="0.85"/>
+
+  <text x="66" y="140" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="38" font-weight="700" letter-spacing="2" fill="url(#sweep)">SUJAY SUDHARSHAN</text>
+  <text x="68" y="178" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#94A3B8">Backend &amp; AI Engineer — agentic workflows on distributed systems</text>
+  <text x="68" y="208" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#64748B">LLD · HLD · microservices · event-driven · observability</text>
+
+  <circle cx="76" cy="250" r="4" fill="#22C55E">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="92" y="254" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748B">explore · build · ship</text>
+
+  <g fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0.5">
+    <path id="e1" d="M840 110 L960 88"/>
+    <path id="e2" d="M960 88 L1080 140"/>
+    <path id="e3" d="M840 110 L900 230"/>
+    <path id="e4" d="M900 230 L1040 248"/>
+    <path id="e5" d="M1040 248 L1120 190"/>
+    <path id="e6" d="M1080 140 L1120 190"/>
+    <path id="e7" d="M960 88 L1040 248"/>
+  </g>
+
+  <g fill="#7DD3FC">
+    <circle r="3" opacity="0">
+      <animateMotion dur="3.2s" repeatCount="indefinite" begin="0s"><mpath xlink:href="#e1"/></animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3" opacity="0">
+      <animateMotion dur="3.6s" repeatCount="indefinite" begin="0.8s"><mpath xlink:href="#e4"/></animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" repeatCount="indefinite" begin="0.8s"/>
+    </circle>
+    <circle r="3" opacity="0">
+      <animateMotion dur="3s" repeatCount="indefinite" begin="1.4s"><mpath xlink:href="#e2"/></animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3s" repeatCount="indefinite" begin="1.4s"/>
+    </circle>
+    <circle r="3" opacity="0">
+      <animateMotion dur="3.4s" repeatCount="indefinite" begin="2s"><mpath xlink:href="#e7"/></animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.4s" repeatCount="indefinite" begin="2s"/>
+    </circle>
+  </g>
+
+  <g fill="#0A1120" stroke="#38BDF8" stroke-width="1.6">
+    <circle cx="840" cy="110" r="6"/>
+    <circle cx="960" cy="88" r="6"/>
+    <circle cx="1080" cy="140" r="6"/>
+    <circle cx="900" cy="230" r="6"/>
+    <circle cx="1040" cy="248" r="6"/>
+    <circle cx="1120" cy="190" r="6"/>
+  </g>
+
+  <g fill="none" stroke="#38BDF8" stroke-width="1.4">
+    <circle cx="960" cy="88" r="6">
+      <animate attributeName="r" values="6;18" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1040" cy="248" r="6">
+      <animate attributeName="r" values="6;18" dur="3s" repeatCount="indefinite" begin="1s"/>
+      <animate attributeName="opacity" values="0.8;0" dur="3s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+  </g>
+</svg>
