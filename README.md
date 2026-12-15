@@ -26,7 +26,7 @@ I like exploring things, building them and solving problems. I learn best by exp
 <p align="center"><b>Languages</b></p>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/java/ED8B00" height="36" alt="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/java/java-original.svg" height="36" alt="Java" />
   &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/python/3776AB" height="36" alt="Python" />
   &nbsp;&nbsp;&nbsp;
@@ -82,7 +82,7 @@ I like exploring things, building them and solving problems. I learn best by exp
 <p align="center"><b>Cloud & DevOps</b></p>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/amazonaws/FF9900" height="36" alt="AWS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="36" alt="AWS" />
   &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/docker/2496ED" height="36" alt="Docker" />
   &nbsp;&nbsp;&nbsp;
@@ -102,13 +102,13 @@ I like exploring things, building them and solving problems. I learn best by exp
   &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/k6/7D64FF" height="36" alt="k6" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/sonarqube/4E9BCD" height="36" alt="SonarQube" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/sonarqube/sonarqube-original.svg" height="36" alt="SonarQube" />
 </p>
 
 <p align="center"><b>Editors & Operating Systems</b></p>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" height="36" alt="VS Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vscode/vscode-original.svg" height="36" alt="VS Code" />
   &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/intellijidea/9B8CFF" height="36" alt="IntelliJ IDEA" />
   &nbsp;&nbsp;&nbsp;
