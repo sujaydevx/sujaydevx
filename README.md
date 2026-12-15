@@ -82,7 +82,9 @@ I like exploring things, building them and solving problems. I learn best by exp
 <p align="center"><b>Cloud & DevOps</b></p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="36" alt="AWS" />
+  <img src="https://cdn.simpleicons.org/amazonaws/FF9900"
+     height="36"
+     alt="AWS" />
   &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/docker/2496ED" height="36" alt="Docker" />
   &nbsp;&nbsp;&nbsp;
