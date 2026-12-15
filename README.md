@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.webp" width="100%" alt="Developer technology banner" />
+  <img src="./banner.png" width="100%" alt="Developer banner" />
 </p>
 
 <h1 align="center">Sujay Sudharshan</h1>
