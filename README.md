@@ -1,8 +1,6 @@
-<h1 align="center">Sujay Sudharshan</h1>
+<img src="./frame.svg" width="100%" alt="" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&height=40&lines=Backend+and+AI+Engineer;Agentic+AI+workflows+on+backend+systems;LLD+%7C+HLD+%7C+Microservices+%7C+Distributed+Systems;Explore.+Build.+Ship." alt="Typing intro" />
-</p>
+<img src="./banner.svg" width="100%" alt="Sujay Sudharshan — Backend and AI Engineer" />
 
 <p align="center">
   <picture>
@@ -15,7 +13,7 @@
 
 ## About
 
-I work on AI backends: agentic AI workflows built on top of microservices and distributed systems, shipped as real products. I design at both levels, LLD (classes, APIs, patterns) and HLD (architecture, scaling, trade-offs).
+I work on AI backends: agentic AI workflows built on top of microservices and distributed systems, shipped as real products. I design at both levels — LLD (classes, APIs, patterns) and HLD (architecture, scaling, trade-offs).
 
 I like exploring things, building them and solving problems. I learn best by experimenting, and I want to contribute to open source and collaborate with other developers.
 
@@ -26,12 +24,11 @@ I like exploring things, building them and solving problems. I learn best by exp
 - **System design:** LLD and HLD, scalability, reliability and observability
 - **Shipping:** containerized services, CI/CD, load testing and monitoring
 
-
 ## Tech Stack
 
 **Engineering Focus**
 
-`LLD` · `HLD` · `Microservices` · `Distributed Systems` · `REST APIs` · `Event-driven Systems` · `Agentic AI`
+`LLD` · `HLD` · `Microservices` · `Distributed Systems` · `REST APIs` · `Event-driven Systems` · `Agentic AI` · `SQL`
 
 ### Languages
 
@@ -44,7 +41,6 @@ I like exploring things, building them and solving problems. I learn best by exp
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/go" width="34" height="34" alt="Go"/><br/><sub>Go</sub></td>
   </tr>
 </table>
-SQL
 
 ### Backend & Frameworks
 
@@ -119,13 +115,14 @@ SQL
   </tr>
 </table>
 
-
 ## Open Source and Collaboration
 
-I want to contribute to open source and build with other developers. If you're working on something in backend systems, distributed systems or agentic AI, or know a good first issue, get in touch.
+I want to contribute to open source and build with other developers. If you're working on something in backend systems, distributed systems or agentic AI — or know a good first issue — get in touch.
 
 ## Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sujay-sudharshan.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sujay-sudharshan-36a72b2b2/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujaysudharshan.527@gmail.com)
+
+<img src="./frame.svg" width="100%" alt="" />
