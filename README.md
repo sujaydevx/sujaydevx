@@ -1,4 +1,3 @@
-```markdown
 <h1 align="center">Sujay Sudharshan</h1>
 
 <p align="center">
@@ -141,4 +140,4 @@ I want to contribute to open source and build with other developers. If you're w
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
-```
+
